@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <style>
+        *{
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            margin: 0;
+            background-color: wheat;
+            animation: move 2s infinite;
+        }
+
+        header{
+            background: lightblue;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        header img{
+            width: 150px;
+            border-radius: 80px;
+            margin-top: 10px;
+        }
+
+        section{
+            background: white;
+            margin: 15px;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        h2{
+            color:burlywood ;
+            border-bottom: 2px solid;
+            padding-bottom: 5px;
+        }
+
+        ul{
+            padding-left: 20px;
+        }
+
+        .skills img{
+            width: 100px;
+            margin: 50px;
+        }
+
+        .skills img:hover{
+            transform: scale(1.5);
+        }
+
+        footer{
+            background: burlywood;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+
+        @media (max-width:768px){
+            header img{
+                width: 120px;
+            }
+            section{
+                margin: 10px;
+            }
+        }
+
+        @keyframes move {
+            0%{background-color:rgb(130, 168, 238);}
+            50%{background-color:rgb(248, 211, 248);}
+            100%{background-color:rgb(212, 171, 241);}
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Sujal Santosh Bujare</h1>
+        <p>E-mail:bujaresujal31@gmail.com | Mobile No.:9960063774</p>
+        <img src="profile-pic.png">
+    </header>
+
+    <section>
+        <h2>Academic / Qualification Details</h2>
+        <ul>
+            <li>B.Tech- D.Y. Patil University</li>
+            <li>HSC - Maharashtra  Board</li>
+            <li>SSC - Maharashtra Board</li>
+        </ul>
+        <p>
+            <a href="marksheetforportfolio.html" target="_blank">View Academic Marksheet</a>
+        </p>
+    </section>
+    
+    <section>
+        <h2>Co-Curricular Activities</h2>
+        <ul>
+            <li>Participated in Web Development Workshop</li>
+            <li>College Coding Competition</li>
+            <li>Sports Meet - Cricket</li>
+        </ul>
+        <a href="coding-certificate.jpg" target="_blank">View Certificates</a>
+    </section>
+    
+    <section class="skills">
+        <h2>Technical Skills</h2>
+        <img src="html.png" alt="HTML">
+        <img src="css.png" alt="CSS">
+        <img src="javascript.png" alt="JavaScript">
+    </section>
+    
+    <section>
+        <h2>Certifications</h2>
+        <ul>
+            <li>HTML & CSS Certification</li>
+            <li>JavaScript Basics Certification</li>
+        </ul>
+    </section>
+    
+    <section>
+        <h2>Hobbies</h2>
+        <ul>
+            <li>Playing Vedio Games</li>
+            <li>Playing Cricket</li>
+            <li>Coding</li>
+        </ul>
+    </section>
+    
+    <section>
+        <h2>Projects</h2>
+        <ul>
+            <li>Personal Portfolio Website</li>
+            <li>Student Registration Form</li>
+        </ul>
+    </section>
+    
+    <footer>
+        <p>© 2026 Sujal Santosh Bujare | B.Tech Portfolio</p>
+    </footer>
+</body>
+</html>
